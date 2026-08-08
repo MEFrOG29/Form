@@ -1,0 +1,159 @@
+@font-face {
+  font-family: "Norse";
+  src:
+    url("font/Norse.woff2") format("woff2"),
+    url("font/Norse.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --primary-clr: #e9e9e9;
+  --logo-container-clr: rgba(0, 0, 0, 0.327);
+  --form-bg-clr: #fff;
+  --left-side-text-clr: #fff;
+  --button-bg-clr: #086310;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  display: flex;
+  background-color: var(--primary-clr);
+  font-family: "Helvetica", "Arial", sans-serif;
+}
+
+div {
+  padding: 0;
+  margin: 0;
+}
+
+.main {
+  display: flex;
+}
+
+.left-side {
+  background: url("photo/background.jpg");
+  background-size: cover;
+  width: 35vw;
+  height: 80vh;
+  padding-top: 20vh;
+}
+
+.logo-container {
+  background-color: var(--logo-container-clr);
+  padding: 10px 0 10px 0;
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.logo {
+  width: 7vw;
+  height: auto;
+}
+
+.logo-text {
+  font-family: "Norse", "Arial", sans-serif;
+  font-size: 7em;
+  font-weight: bold;
+  color: var(--left-side-text-clr);
+  margin: auto 0;
+}
+
+.license {
+  display: flex;
+  height: 58vh;
+  align-items: end;
+  justify-content: center;
+  color: var(--left-side-text-clr);
+  gap: 2px;
+}
+
+.license > a {
+  color: var(--left-side-text-clr);
+}
+
+.info-1,
+.info-2 {
+  font-size: 1.1em;
+  margin-left: 2rem;
+  max-width: 55ch;
+  text-align: left;
+}
+
+.info-1 {
+  margin-top: 8rem;
+}
+
+.right-side {
+  width: 65vw;
+}
+
+.form-title {
+  padding-top: 0.7rem;
+}
+
+.form {
+  padding-left: 2rem;
+  background-color: var(--form-bg-clr);
+  box-shadow: 0 3px 2px rgb(198, 197, 197);
+  width: 100%;
+  height: 230px;
+}
+
+.form-main {
+  height: 20vh;
+  width: 35vw;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 1em;
+}
+
+.form-div {
+  display: flex;
+  width: 200px;
+  flex-direction: column;
+}
+
+input {
+  width: 200px;
+}
+
+input:required {
+  border: 1px solid red;
+  border-radius: 3px;
+}
+
+label {
+  font-size: 0.7em;
+  font-weight: bold;
+}
+
+.submit-button {
+  margin-left: 2rem;
+  margin-top: 1rem;
+  padding: 0.7em 3.5em;
+  color: var(--form-bg-clr);
+  background-color: var(--button-bg-clr);
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  box-shadow: 1px 1px 2px rgb(209, 209, 209);
+  cursor: pointer;
+}
+
+.login-p {
+  margin-left: 2rem;
+  margin-top: 1.5rem;
+  font-size: 0.9em;
+  font-weight: 500;
+}
+
+.login-link {
+  color: var(--button-bg-clr);
+  text-decoration: none;
+  font-weight: bold;
+}
