@@ -9,10 +9,12 @@
 }
 
 :root {
-  --primary-clr: #e9e9e9;
+  --left-side-bg-img: url("photo/background.jpg");
+  --right-side-bg-clr: #e9e9e9;
   --logo-container-clr: rgba(0, 0, 0, 0.327);
   --form-bg-clr: #fff;
   --left-side-text-clr: #fff;
+  --right-side-text-clr: #000;
   --button-bg-clr: #086310;
 }
 
@@ -20,7 +22,7 @@ body {
   padding: 0;
   margin: 0;
   display: flex;
-  background-color: var(--primary-clr);
+  background-color: var(--right-side-bg-clr);
   font-family: "Helvetica", "Arial", sans-serif;
 }
 
@@ -29,19 +31,18 @@ div {
   margin: 0;
 }
 
-.main {
-  display: flex;
-}
-
 .left-side {
-  background: url("photo/background.jpg");
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  background-image: var(--left-side-bg-img);
   background-size: cover;
   width: 35vw;
-  height: 80vh;
-  padding-top: 20vh;
+  height: 100vh;
 }
 
 .logo-container {
+  margin-top: 20vh;
   background-color: var(--logo-container-clr);
   padding: 10px 0 10px 0;
   display: flex;
@@ -63,12 +64,8 @@ div {
 }
 
 .license {
-  display: flex;
-  height: 58vh;
-  align-items: end;
-  justify-content: center;
   color: var(--left-side-text-clr);
-  gap: 2px;
+  margin-top: auto;
 }
 
 .license > a {
@@ -81,6 +78,7 @@ div {
   margin-left: 2rem;
   max-width: 55ch;
   text-align: left;
+  color: var(--right-side-text-clr);
 }
 
 .info-1 {
@@ -93,10 +91,10 @@ div {
 
 .form-title {
   padding-top: 0.7rem;
+  margin-left: 2rem;
 }
 
-.form {
-  padding-left: 2rem;
+#form {
   background-color: var(--form-bg-clr);
   box-shadow: 0 3px 2px rgb(198, 197, 197);
   width: 100%;
@@ -110,6 +108,7 @@ div {
   flex-direction: column;
   flex-wrap: wrap;
   gap: 1em;
+  margin-left: 2rem;
 }
 
 .form-div {
